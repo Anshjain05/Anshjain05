@@ -1,20 +1,35 @@
 <h1 align="center">Hi 👋, I'm Ansh Jain</h1>
-<h3 align="center">Data Analyst | Exploring Generative AI | Turning Data into Decisions</h3>
+<h3 align="center">Data Engineer | Microsoft Fabric & Snowflake | Master Data, ETL & Data Quality</h3>
 
-- 🌱 I’m currently learning **Python, Advanced Excel, SQL, MongoDB, Power BI (Advanced DAX), R, Machine Learning algorithms, and Generative AI techniques**  
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Fabric%20Data%20Engineer%20Associate%20(DP--700)-0078D4?logo=microsoft&logoColor=white" alt="DP-700"/>
+</p>
 
-- 👨‍💻 Check out my projects: [GitHub](https://github.com/anshjain05)  
+I build production data pipelines that keep business data consistent across systems. My work covers ERP migration, master data synchronization, REST API ingestion, and data quality validation on Microsoft Fabric, SQL Server, and Snowflake.
 
-- 💬 Ask me about: **Python (NumPy, pandas, matplotlib, scikit-learn), SQL (Joins, Subqueries, Window Functions), Power BI (Dashboards, DAX), Advanced Excel, MongoDB, R, Data Cleaning, AI/ML, and Generative AI**  
+- 💼 **Currently:** Associate Software Engineer at **Orange Data Tech Pvt. Ltd**, delivering data integration, warehousing, and real-time pipeline solutions for client engagements.
 
-- 💼 **Current Internship:**  
-I am currently a **Software Engineer Intern** at **Orange Data Tech Pvt Ltd**, working on **diverse projects** including **Microsoft Fabric, AI/ML models, FastAPI, REST APIs, SSMS, and Postman**. This experience allows me to contribute to multiple domains and gain hands-on exposure to **full-stack and AI-driven solutions**.
+- 🔧 **What I work on:**
+  - ERP data migration and daily cross-system sync (Dynamics 365 Business Central, ETM, SQL Server)
+  - Master data synchronization with deduplication, checksum-based delta detection, and status-flag validation
+  - Reusable REST API ingestion frameworks in Python with JSON mapping and control/log tables for auditability
+  - Medallion architecture (Bronze/Silver/Gold) on Microsoft Fabric
+  - Pipeline monitoring dashboards in Power BI
 
-- 📫 Contact me: **anshjainsdw@gmail.com**  
+- 📈 **Highlights:**
+  - Helped a logistics client retire legacy SAP by migrating to Business Central, now 100% live in production
+  - Built an invoice automation engine delivering 1,000+ invoices daily to 300–500 customers with no manual effort
+  - Replaced Fivetran with Fabric Copy Jobs for a client, saving about **$300K per year**
 
-- 📄 Resume / Experiences: [Link](https://drive.google.com/file/d/1gjrmP27ZWOEM5AfWnfGXSyAZ-ojdM8sc/view?usp=sharing)  
+- 🌱 **Learning:** MDM and data governance concepts, advanced SQL performance tuning, and LLM-powered analytics (RAG, Snowflake Cortex AI, Microsoft AI Foundry)
 
-- ⚡ Fun fact: **When I’m not crunching numbers, I’m exploring new tech trends and generative AI tools**
+- 💬 **Ask me about:** SQL (T-SQL, stored procedures, window functions), Python ETL, Microsoft Fabric, Snowflake, Business Central integrations, data quality checks, and pipeline design
+
+- 🎓 **Education:** M.Sc. in Data Science and Analytics, DAVV Indore
+
+- 📫 **Contact:** anshjainsdw@gmail.com
+
+- 📄 **Resume:** [View here](https://drive.google.com/file/d/1gjrmP27ZWOEM5AfWnfGXSyAZ-ojdM8sc/view?usp=sharing)
 
 ---
 
@@ -23,6 +38,9 @@ I am currently a **Software Engineer Intern** at **Orange Data Tech Pvt Ltd**, w
   <a href="https://linkedin.com/in/ansh-jain-ansh-jain" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
+  <a href="https://leetcode.com/u/Ansh_Jain05/" target="blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black" alt="LeetCode" height="30" />
+  </a>
   <a href="https://www.hackerrank.com/anshjainsdw" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" />
   </a>
@@ -30,12 +48,13 @@ I am currently a **Software Engineer Intern** at **Orange Data Tech Pvt Ltd**, w
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
-  <a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_Fabric_logo.svg" alt="Microsoft Fabric" width="40" height="40"/></a>
-  <a href="https://www.microsoft.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft" width="40" height="40"/></a>
+  <img src="https://img.shields.io/badge/SQL-4479A1?logo=microsoftsqlserver&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?logo=microsoft&logoColor=white" alt="Microsoft Fabric"/>
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white" alt="Snowflake"/>
+  <img src="https://img.shields.io/badge/Azure%20Functions-0062AD?logo=azurefunctions&logoColor=white" alt="Azure Functions"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Dynamics%20365-002050?logo=dynamics365&logoColor=white" alt="Dynamics 365 Business Central"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git"/>
 </p>

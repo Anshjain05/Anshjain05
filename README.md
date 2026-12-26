@@ -22,11 +22,10 @@ I build production data pipelines that load only what changed, stop bad rows ear
 | PEO company | HR data pipeline from REST API to Snowflake | Every run logged and auditable |
 | PEO company | SharePoint change tracking with Azure Functions and Snowflake | Follows edits, renames, moves and deletes |
 
-### Personal projects
+### Personal and freelance projects
 
 - [**AImend**](https://github.com/Anshjain05/AImend): Chrome extension and Flask backend that improve prompts using retrieval and conversation memory
-- [**AdventureWorks dashboard**](https://github.com/Anshjain05/adventureworks-powerbi-dashboard): three-page Power BI sales report
-- [**Marksheet generator**](https://github.com/Anshjain05/Marksheet-Project): Streamlit app that turns Excel data into PDF marksheets
+- [**Marksheet generator**](https://github.com/Anshjain05/Marksheet-Project): freelance Streamlit app that turns a school's Excel data into PDF marksheets. One of the first projects I earned money from, and the school still uses it
 
 ### Skills
 

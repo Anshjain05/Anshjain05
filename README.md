@@ -1,60 +1,45 @@
-<h1 align="center">Hi 👋, I'm Ansh Jain</h1>
-<h3 align="center">Data Engineer | Microsoft Fabric & Snowflake | Master Data, ETL & Data Quality</h3>
+<h1 align="center">Ansh Jain</h1>
+<h3 align="center">Data Engineer | Microsoft Fabric, Snowflake, Python, SQL</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Certified-Fabric%20Data%20Engineer%20Associate%20(DP--700)-0078D4?logo=microsoft&logoColor=white" alt="DP-700"/>
+  <a href="https://anshjain05.github.io/"><img src="https://img.shields.io/badge/Portfolio-2F379F" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/-ansh-jain"><img src="https://img.shields.io/badge/LinkedIn-0A66C2" alt="LinkedIn"/></a>
+  <a href="https://anshjain05.github.io/Ansh_Jain_Resume.pdf"><img src="https://img.shields.io/badge/Resume-15162F" alt="Resume"/></a>
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Fabric%20Data%20Engineer%20(DP--700)-0078D4" alt="Microsoft Certified: Fabric Data Engineer Associate, DP-700"/>
 </p>
 
-I build production data pipelines that keep business data consistent across systems. My work covers ERP migration, master data synchronization, REST API ingestion, and data quality validation on Microsoft Fabric, SQL Server, and Snowflake.
+I build production data pipelines that load only what changed, stop bad rows early and log every run. I work as an Associate Software Engineer at **Orange Data Tech** in Indore, India.
 
-- 💼 **Currently:** Associate Software Engineer at **Orange Data Tech Pvt. Ltd**, delivering data integration, warehousing, and real-time pipeline solutions for client engagements.
+**[See all 12 client projects, with their data flows, on my portfolio](https://anshjain05.github.io/#work)**
 
-- 🔧 **What I work on:**
-  - ERP data migration and daily cross-system sync (Dynamics 365 Business Central, ETM, SQL Server)
-  - Master data synchronization with deduplication, checksum-based delta detection, and status-flag validation
-  - Reusable REST API ingestion frameworks in Python with JSON mapping and control/log tables for auditability
-  - Medallion architecture (Bronze/Silver/Gold) on Microsoft Fabric
-  - Pipeline monitoring dashboards in Power BI
+### Selected client work
 
-- 📈 **Highlights:**
-  - Helped a logistics client retire legacy SAP by migrating to Business Central, now 100% live in production
-  - Built an invoice automation engine delivering 1,000+ invoices daily to 300–500 customers with no manual effort
-  - Replaced Fivetran with Fabric Copy Jobs for a client, saving about **$300K per year**
+| Client | What I built | Result |
+|---|---|---|
+| Logistics company | Migration and daily sync into Dynamics 365 Business Central | Old SAP system fully retired |
+| Logistics company | Scheduled invoice engine with a rules table | 1,000+ invoices a day to 300–500 customers |
+| Automotive company | Fabric Copy Jobs in place of Fivetran | Up to 5,000 rows a second, about $300K saved a year |
+| PEO company | HR data pipeline from REST API to Snowflake | Every run logged and auditable |
+| PEO company | SharePoint change tracking with Azure Functions and Snowflake | Follows edits, renames, moves and deletes |
 
-- 🌱 **Learning:** MDM and data governance concepts, advanced SQL performance tuning, and LLM-powered analytics (RAG, Snowflake Cortex AI, Microsoft AI Foundry)
+### Personal projects
 
-- 💬 **Ask me about:** SQL (T-SQL, stored procedures, window functions), Python ETL, Microsoft Fabric, Snowflake, Business Central integrations, data quality checks, and pipeline design
+- [**AImend**](https://github.com/Anshjain05/AImend): Chrome extension and Flask backend that improve prompts using retrieval and conversation memory
+- [**AdventureWorks dashboard**](https://github.com/Anshjain05/adventureworks-powerbi-dashboard): three-page Power BI sales report
+- [**Marksheet generator**](https://github.com/Anshjain05/Marksheet-Project): Streamlit app that turns Excel data into PDF marksheets
 
-- 🎓 **Education:** M.Sc. in Data Science and Analytics, DAVV Indore
+### Skills
 
-- 📫 **Contact:** anshjainsdw@gmail.com
+- **Languages:** Python (PySpark, Pandas), SQL (T-SQL, stored procedures, window functions), KQL, DAX
+- **Platforms:** Microsoft Fabric, Snowflake, SQL Server, Azure Functions, Power BI, Dynamics 365 Business Central
+- **Data engineering:** incremental loading, delta detection, medallion architecture, data quality checks, REST API ingestion
+- **Proofs of concept:** dbt Core, Apache Airflow, CI/CD with GitHub Actions
+- **AI:** RAG, LLM APIs, Snowflake Cortex AI, Microsoft AI Foundry
 
-- 📄 **Resume:** [View here](https://drive.google.com/file/d/1gjrmP27ZWOEM5AfWnfGXSyAZ-ojdM8sc/view?usp=sharing)
+### Education and community
 
----
+- M.Sc. Data Science and Analytics, DAVV Indore
+- Community Manager, Indore Data & BI Community
+- [LeetCode](https://leetcode.com/u/Ansh_Jain05/) and [HackerRank](https://www.hackerrank.com/profile/anshjainsdw) (5 stars in Python, 4 stars in SQL)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/ansh-jain-ansh-jain" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://leetcode.com/u/Ansh_Jain05/" target="blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black" alt="LeetCode" height="30" />
-  </a>
-  <a href="https://www.hackerrank.com/anshjainsdw" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" />
-  </a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-4479A1?logo=microsoftsqlserver&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?logo=microsoft&logoColor=white" alt="Microsoft Fabric"/>
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white" alt="Snowflake"/>
-  <img src="https://img.shields.io/badge/Azure%20Functions-0062AD?logo=azurefunctions&logoColor=white" alt="Azure Functions"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Dynamics%20365-002050?logo=dynamics365&logoColor=white" alt="Dynamics 365 Business Central"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git"/>
-</p>
+**Contact:** anshjainsdw@gmail.com
